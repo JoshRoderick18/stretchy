@@ -1,0 +1,399 @@
+{
+  "exercises": [
+    {
+      "id": "pelvic_tilt",
+      "name": "Inclinación pélvica",
+      "sided": false,
+      "cues": [
+        "Boca arriba, con las rodillas flexionadas",
+        "Aplana la zona lumbar contra el piso",
+        "Suelta despacio y repite"
+      ],
+      "voiceHint": "Boca arriba, con las rodillas flexionadas."
+    },
+    {
+      "id": "knee_to_chest",
+      "name": "Rodilla al pecho",
+      "sided": true,
+      "cues": [
+        "Lleva una rodilla hacia el pecho",
+        "Sostén con ambas manos, sin forzar",
+        "Respira lento y relaja la espalda"
+      ],
+      "voiceHint": "Boca arriba. Lleva una rodilla hacia el pecho."
+    },
+    {
+      "id": "sciatic_glide",
+      "name": "Deslizamiento del ciático",
+      "sided": true,
+      "cues": [
+        "Sostén el muslo con las dos manos",
+        "Estira y flexiona la rodilla, lento",
+        "Solo hasta sentir una tensión suave"
+      ],
+      "voiceHint": "Boca arriba. Sostén el muslo y estira la rodilla con suavidad."
+    },
+    {
+      "id": "figure_four",
+      "name": "Glúteo en cuatro",
+      "sided": true,
+      "cues": [
+        "Cruza el tobillo sobre la otra rodilla",
+        "Acerca el muslo hacia el pecho",
+        "Mantén los hombros relajados"
+      ],
+      "voiceHint": "Boca arriba. Cruza un tobillo sobre la otra rodilla."
+    },
+    {
+      "id": "knee_rolls",
+      "name": "Rodillas a los costados",
+      "sided": false,
+      "cues": [
+        "Rodillas juntas y flexionadas",
+        "Déjalas caer hacia un lado y hacia el otro",
+        "Mantén los hombros apoyados"
+      ],
+      "voiceHint": "Boca arriba. Deja caer las rodillas de un lado al otro."
+    },
+    {
+      "id": "glute_bridge",
+      "name": "Puente de glúteos",
+      "sided": false,
+      "cues": [
+        "Aprieta los glúteos y eleva la cadera",
+        "Sube en tres segundos, baja en tres",
+        "No arquees la zona lumbar"
+      ],
+      "voiceHint": "Boca arriba. Eleva la cadera y baja despacio."
+    },
+    {
+      "id": "cat_cow",
+      "name": "Gato y vaca",
+      "sided": false,
+      "cues": [
+        "En cuatro apoyos",
+        "Redondea la espalda, luego déjala bajar",
+        "Movimiento lento, siguiendo la respiración"
+      ],
+      "voiceHint": "En cuatro apoyos. Redondea y arquea la espalda con suavidad."
+    },
+    {
+      "id": "bird_dog",
+      "name": "Brazo y pierna opuestos",
+      "sided": false,
+      "cues": [
+        "En cuatro apoyos, con la espalda recta",
+        "Estira un brazo y la pierna contraria",
+        "Alterna los lados sin girar la cadera"
+      ],
+      "voiceHint": "En cuatro apoyos. Estira un brazo y la pierna contraria, alternando."
+    },
+    {
+      "id": "hip_flexor",
+      "name": "Flexor de cadera",
+      "sided": true,
+      "cues": [
+        "Una rodilla apoyada, el otro pie adelante",
+        "Lleva la pelvis hacia adelante, sin arquear",
+        "Siente el estiramiento al frente de la cadera"
+      ],
+      "voiceHint": "De rodillas, con un pie adelante. Lleva la pelvis hacia adelante."
+    },
+    {
+      "id": "childs_pose",
+      "name": "Postura del niño",
+      "sided": false,
+      "cues": [
+        "Siéntate sobre los talones",
+        "Estira los brazos hacia adelante",
+        "Respira profundo y suelta la espalda"
+      ],
+      "voiceHint": "De rodillas. Siéntate sobre los talones y estira los brazos."
+    },
+    {
+      "id": "plantar_fascia_stretch",
+      "name": "Estiramiento de la planta",
+      "sided": true,
+      "cues": [
+        "Sentado, cruza un pie sobre la otra rodilla",
+        "Lleva los dedos hacia la espinilla hasta tensar la planta",
+        "Mantén diez segundos, suelta y repite"
+      ],
+      "voiceHint": "Sentado. Cruza un pie sobre la otra rodilla y lleva los dedos hacia atrás."
+    },
+    {
+      "id": "foot_roll",
+      "name": "Rodar la planta del pie",
+      "sided": true,
+      "cues": [
+        "Sentado, apoya el pie sobre una botella o una pelota",
+        "Rueda despacio desde el talón hasta los dedos",
+        "Presiona solo hasta una molestia suave"
+      ],
+      "voiceHint": "Sentado. Rueda la planta del pie sobre una botella o una pelota."
+    },
+    {
+      "id": "calf_stretch",
+      "name": "Pantorrilla en la pared",
+      "sided": true,
+      "cues": [
+        "Manos en la pared y una pierna atrás",
+        "Rodilla de atrás estirada y talón apoyado",
+        "Inclínate hasta sentir la pantorrilla"
+      ],
+      "voiceHint": "Frente a la pared, una pierna atrás con la rodilla estirada y el talón apoyado."
+    },
+    {
+      "id": "soleus_stretch",
+      "name": "Sóleo en la pared",
+      "sided": true,
+      "cues": [
+        "Misma posición, un poco más cerca de la pared",
+        "Flexiona la rodilla de atrás sin levantar el talón",
+        "Siente el estiramiento abajo, cerca del talón"
+      ],
+      "voiceHint": "Frente a la pared. Flexiona la rodilla de atrás sin levantar el talón."
+    },
+    {
+      "id": "toe_curl",
+      "name": "Flexión de dedos",
+      "sided": false,
+      "cues": [
+        "Pies apoyados en el piso",
+        "Encoge los dedos como para arrugar una toalla",
+        "Mantén dos segundos y suelta"
+      ],
+      "voiceHint": "Con los pies apoyados, encoge los dedos y suelta."
+    },
+    {
+      "id": "short_foot",
+      "name": "Elevación del arco",
+      "sided": true,
+      "cues": [
+        "Pie apoyado, con los dedos largos y relajados",
+        "Acerca la base del dedo gordo al talón para subir el arco",
+        "Mantén cinco segundos y suelta"
+      ],
+      "voiceHint": "Con el pie apoyado, sube el arco sin encoger los dedos."
+    },
+    {
+      "id": "heel_raise_ball",
+      "name": "Talones con pelota",
+      "sided": false,
+      "cues": [
+        "De pie, con una pelota entre los talones",
+        "Aprieta la pelota y sube los talones despacio",
+        "Baja lento, sin soltar la pelota"
+      ],
+      "voiceHint": "De pie, con una pelota entre los talones. Aprieta y sube despacio."
+    },
+    {
+      "id": "heel_raise_towel",
+      "name": "Talón con toalla",
+      "sided": true,
+      "cues": [
+        "En un pie, con los dedos sobre una toalla enrollada",
+        "Sube despacio, sostén arriba y baja lento",
+        "Apóyate en la pared para el equilibrio"
+      ],
+      "voiceHint": "En un pie, con los dedos sobre una toalla enrollada. Sube y baja despacio."
+    },
+    {
+      "id": "band_inversion",
+      "name": "Inversión con banda",
+      "sided": true,
+      "equipment": "band",
+      "cues": [
+        "Sentado, tobillos cruzados y la banda en la punta del pie",
+        "Pasa la banda por el otro pie y sujétala con la mano",
+        "Gira la punta hacia adentro y vuelve despacio"
+      ],
+      "voiceHint": "Sentado, con la banda en la punta del pie. Gira hacia adentro y vuelve despacio."
+    },
+    {
+      "id": "single_leg_balance",
+      "name": "Equilibrio en un pie",
+      "sided": true,
+      "cues": [
+        "De pie sobre una pierna, sin calzado",
+        "Mantén el arco arriba y el talón derecho",
+        "Rodilla alineada con el segundo dedo"
+      ],
+      "voiceHint": "De pie sobre una pierna. Mantén el arco arriba y la rodilla alineada."
+    },
+    {
+      "id": "clamshell",
+      "name": "Almeja",
+      "sided": true,
+      "cues": [
+        "De costado, con las rodillas flexionadas y los pies juntos",
+        "Abre la rodilla de arriba sin girar la pelvis",
+        "Baja despacio"
+      ],
+      "voiceHint": "De costado, con las rodillas flexionadas. Abre la rodilla de arriba sin mover la pelvis."
+    },
+    {
+      "id": "side_leg_raise",
+      "name": "Elevación de pierna",
+      "sided": true,
+      "cues": [
+        "De costado, con la pierna de arriba estirada",
+        "Súbela apenas hacia atrás, con el pie apuntando al frente",
+        "Baja despacio, sin balancear el tronco"
+      ],
+      "voiceHint": "De costado, sube la pierna de arriba estirada y baja lento."
+    },
+    {
+      "id": "hip_hike",
+      "name": "Descenso de pelvis",
+      "sided": true,
+      "cues": [
+        "De pie sobre un escalón, con un pie en el aire",
+        "Deja caer la cadera libre y vuelve a nivelarla",
+        "Rodilla de apoyo estirada y tronco quieto"
+      ],
+      "voiceHint": "De pie sobre un escalón. Baja y sube la cadera del lado libre."
+    }
+  ],
+  "programs": [
+    {
+      "id": "back",
+      "name": "Espalda y ciática",
+      "summary": "Movilidad para la zona lumbar, la cadera y el nervio ciático.",
+      "tone": "sky",
+      "cover": "bird_dog",
+      "careNote": "Muévete suave y sin dolor. Si un ejercicio aumenta el dolor o lo lleva hacia la pierna, detente.",
+      "routines": ["daily", "short_break", "gentle"]
+    },
+    {
+      "id": "feet",
+      "name": "Pies y pisada",
+      "summary": "Fascia plantar, arco, tibial posterior y caderas alineadas.",
+      "tone": "leaf",
+      "cover": "calf_stretch",
+      "careNote": "Trabaja sin dolor agudo. Si un ejercicio aumenta el dolor del talón o del arco, baja la intensidad o detente.",
+      "routines": ["feet_full", "plantar_stretch", "arch_hips"]
+    }
+  ],
+  "routines": [
+    {
+      "id": "daily",
+      "name": "Rutina diaria",
+      "summary": "Movilidad completa para la zona lumbar y la cadera.",
+      "tone": "sky",
+      "cover": "bird_dog",
+      "prepareSeconds": 12,
+      "restSeconds": 15,
+      "switchSeconds": 6,
+      "steps": [
+        {"exercise": "pelvic_tilt", "seconds": 60},
+        {"exercise": "knee_to_chest", "seconds": 30},
+        {"exercise": "sciatic_glide", "seconds": 40},
+        {"exercise": "figure_four", "seconds": 40},
+        {"exercise": "knee_rolls", "seconds": 60},
+        {"exercise": "glute_bridge", "seconds": 60},
+        {"exercise": "cat_cow", "seconds": 60, "restSeconds": 20},
+        {"exercise": "bird_dog", "seconds": 60},
+        {"exercise": "hip_flexor", "seconds": 40, "restSeconds": 20},
+        {"exercise": "childs_pose", "seconds": 60, "restSeconds": 20}
+      ]
+    },
+    {
+      "id": "short_break",
+      "name": "Pausa corta",
+      "summary": "Cinco minutos para cortar las horas sentado.",
+      "tone": "leaf",
+      "cover": "cat_cow",
+      "prepareSeconds": 12,
+      "restSeconds": 15,
+      "switchSeconds": 6,
+      "steps": [
+        {"exercise": "cat_cow", "seconds": 45},
+        {"exercise": "knee_to_chest", "seconds": 20, "restSeconds": 20},
+        {"exercise": "figure_four", "seconds": 30},
+        {"exercise": "hip_flexor", "seconds": 30, "restSeconds": 20},
+        {"exercise": "childs_pose", "seconds": 45, "restSeconds": 20}
+      ]
+    },
+    {
+      "id": "gentle",
+      "name": "Día suave",
+      "summary": "Movimientos suaves para los días con molestias.",
+      "tone": "coral",
+      "cover": "childs_pose",
+      "prepareSeconds": 12,
+      "restSeconds": 15,
+      "switchSeconds": 6,
+      "steps": [
+        {"exercise": "pelvic_tilt", "seconds": 60},
+        {"exercise": "knee_to_chest", "seconds": 30},
+        {"exercise": "knee_rolls", "seconds": 60},
+        {"exercise": "childs_pose", "seconds": 60, "restSeconds": 20}
+      ]
+    },
+    {
+      "id": "feet_full",
+      "name": "Sesión completa",
+      "summary": "Planta, arco, tibial posterior y caderas en una sola sesión.",
+      "tone": "sky",
+      "cover": "heel_raise_towel",
+      "prepareSeconds": 15,
+      "restSeconds": 15,
+      "switchSeconds": 6,
+      "steps": [
+        {"exercise": "plantar_fascia_stretch", "seconds": 40},
+        {"exercise": "foot_roll", "seconds": 30},
+        {"exercise": "calf_stretch", "seconds": 30},
+        {"exercise": "soleus_stretch", "seconds": 30},
+        {"exercise": "short_foot", "seconds": 30},
+        {"exercise": "band_inversion", "seconds": 40, "restSeconds": 20},
+        {"exercise": "heel_raise_ball", "seconds": 45},
+        {"exercise": "heel_raise_towel", "seconds": 40, "restSeconds": 20},
+        {"exercise": "single_leg_balance", "seconds": 30},
+        {"exercise": "clamshell", "seconds": 40, "restSeconds": 20},
+        {"exercise": "side_leg_raise", "seconds": 40},
+        {"exercise": "hip_hike", "seconds": 30, "restSeconds": 20},
+        {"exercise": "hip_flexor", "seconds": 30, "restSeconds": 20}
+      ]
+    },
+    {
+      "id": "plantar_stretch",
+      "name": "Fascia plantar",
+      "summary": "Estiramientos suaves de planta y pantorrilla para todos los días.",
+      "tone": "leaf",
+      "cover": "plantar_fascia_stretch",
+      "prepareSeconds": 15,
+      "restSeconds": 15,
+      "switchSeconds": 6,
+      "steps": [
+        {"exercise": "plantar_fascia_stretch", "seconds": 60},
+        {"exercise": "foot_roll", "seconds": 40},
+        {"exercise": "calf_stretch", "seconds": 30},
+        {"exercise": "soleus_stretch", "seconds": 30},
+        {"exercise": "toe_curl", "seconds": 40}
+      ]
+    },
+    {
+      "id": "arch_hips",
+      "name": "Pisada y caderas",
+      "summary": "Fuerza de arco, tibial posterior y caderas. Día por medio.",
+      "tone": "coral",
+      "cover": "clamshell",
+      "prepareSeconds": 15,
+      "restSeconds": 15,
+      "switchSeconds": 6,
+      "steps": [
+        {"exercise": "short_foot", "seconds": 40},
+        {"exercise": "toe_curl", "seconds": 40},
+        {"exercise": "band_inversion", "seconds": 45, "restSeconds": 20},
+        {"exercise": "heel_raise_ball", "seconds": 60},
+        {"exercise": "heel_raise_towel", "seconds": 45, "restSeconds": 20},
+        {"exercise": "single_leg_balance", "seconds": 30},
+        {"exercise": "clamshell", "seconds": 45, "restSeconds": 20},
+        {"exercise": "side_leg_raise", "seconds": 45},
+        {"exercise": "hip_hike", "seconds": 30, "restSeconds": 20},
+        {"exercise": "glute_bridge", "seconds": 60, "restSeconds": 20}
+      ]
+    }
+  ]
+}
